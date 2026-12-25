@@ -64,6 +64,17 @@ limits = ResourceLimits.from_mapping({
   throttled by host CPU load, and still drops to the minimum when RAM is critical.
 - Flowguard schedules admitted work only; it grants no execution authority.
 
+## Writers and worktrees
+
+`writer_isolation.plan_adapter_writes` decides which adapters may write. It only plans: it creates no lease and starts
+nothing.
+
+- `worktree_identity` gives one name to one checkout. With `roots=["/home/me/app", "/workspace"]` the host path and the
+  container path are the same worktree.
+- `leases` are observed by the caller. An interrupted lease still belongs to its writer; an old `fence` is refused; after
+  an `unknown` effect nobody writes until someone has checked it.
+- Pass the `resource` of an accepted row to `add_task`, so that the scheduler uses the same name.
+
 ## Dependency validation
 
 `execute_dag` validates the entire graph before starting actions or reserving
