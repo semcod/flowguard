@@ -107,3 +107,8 @@ actions before releasing ownership, allowing the engine to be reused safely.
 ```bash
 pytest -v tests/
 ```
+
+## Documentation
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
