@@ -1,0 +1,59 @@
+{
+  "schema": "wellmanifest.urg/criterion-evidence-record/v1alpha1",
+  "task_ref": "semcod/flowguard/fg-01",
+  "repository": "semcod/flowguard",
+  "pr_number": 11,
+  "pr_url": "https://github.com/semcod/flowguard/pull/11",
+  "head_sha": "423cabfadd74c222403e812ca7390d5fec8021ad",
+  "merge_commit": "c7d4b92c1c6d5fb0a26137978ebde8c86cb57b16",
+  "review_id": "PRR_kwDOVaXeac8AAAABhHV85w",
+  "fixture_files": {
+    "src/flowguard/writer_isolation.py": "63605fc53d6c37802a2905dbc1fffcba739c264513d8d85d10b9dc45ca4ec500",
+    "tests/test_writer_isolation.py": "43afd2cc03dc3798b8866b3068244f0fa6a626a2baf6e64fee6cb45e5996ef84",
+    "tests/test_writer_isolation_native.py": "3d2a207993cb6f8c1b014f94bc62c8bf1737e28afdb24f25627e36496e60805d"
+  },
+  "evidence_records": [
+    {
+      "criterion_id": "semcod/flowguard/fg-01#primary:bf37a4b65351e835",
+      "criterion_version": 1,
+      "criterion_sha256": "bf37a4b65351e835031f294f51e210f3105dcb0980df87432e617b154cf66dca",
+      "inventory": "development/walidacja/r618/criterion-inventory.json",
+      "source": "github.com/semcod/flowguard/pull/8@64f38da79eabfbff4cb10bf090e6bc8e106892dd",
+      "observed_at": "2026-12-24T10:08:32Z",
+      "review_id": "PRR_kwDOVaXeac8AAAABgxsujQ",
+      "actor": "tom-sapletta-com",
+      "verifier_actor": "app/ifuri-validator-agent",
+      "authority": false,
+      "acceptance_granted": false,
+      "production_gate": "HOLD"
+    },
+    {
+      "criterion_id": "semcod/flowguard/fg-01#r61-writer-alias:a56031bdce7d83b9",
+      "criterion_version": 1,
+      "criterion_sha256": "a56031bdce7d83b906f40834def0f31b3965fc2cb60f185db9af9fd168556952",
+      "inventory": "development/walidacja/r618/criterion-inventory.json",
+      "source": "github.com/semcod/flowguard/pull/9@19846ae21359231b1c0a6592629a12c336612a50",
+      "observed_at": "2026-12-25T11:11:17Z",
+      "review_id": "PRR_kwDOVaXeac8AAAABg9fI1w",
+      "actor": "tom-sapletta-com",
+      "verifier_actor": "app/ifuri-validator-agent",
+      "authority": false,
+      "acceptance_granted": false,
+      "production_gate": "HOLD"
+    },
+    {
+      "criterion_id": "semcod/flowguard/fg-01#r6101-reuse:9e12b24a6cafca9f",
+      "criterion_version": 1,
+      "criterion_sha256": "9e12b24a6cafca9f85d85280b871f7c0da2a910057ba73ea507636c6c63b396b",
+      "inventory": "development/walidacja/r618/criterion-inventory.json",
+      "source": "github.com/semcod/flowguard/pull/11@c7d4b92c1c6d5fb0a26137978ebde8c86cb57b16",
+      "observed_at": "2026-12-26T21:49:30Z",
+      "review_id": "PRR_kwDOVaXeac8AAAABhHV85w",
+      "actor": "tom-sapletta-com",
+      "verifier_actor": "app/ifuri-validator-agent",
+      "authority": false,
+      "acceptance_granted": false,
+      "production_gate": "HOLD"
+    }
+  ]
+}
